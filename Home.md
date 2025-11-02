@@ -1,0 +1,1 @@
+Welcome to the typescript_data_structures_and_algorithms wiki!
